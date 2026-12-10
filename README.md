@@ -1,3 +1,30 @@
 # flatmap
 
-Use this package when the next step of a computation has to be chosen from a value that an earlier step produced: wrap that choice in a `FlatMap<Source, Continuation>`, which consumes the produced value and returns the continuation to run next, and which may be noncopyable. `FlatMap` only names the choice and runs nothing itself; a consumer such as parser runs the upstream and then the continuation. When the step only turns one value into another and nothing runs afterwards, use the sibling map instead.
+Use this package when the next step of a computation has to be chosen from a value that an earlier step produced: wrap that choice in a FlatMap<Source, Continuation>, which consumes the produced value and returns the continuation to run next, and which may be noncopyable.
+
+Class: atom.
+
+## Products
+
+- `FlatMap` (library)
+- `FlatMap Test Support` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### FlatMap
+
+- `FlatMap` (struct)
+
+## Laws
+
+- `FlatMap.Laws.application(_:source:)`
+- `FlatMap.Laws.once(_:source:)`
+- `FlatMap.Laws.storage(_:source:)`
