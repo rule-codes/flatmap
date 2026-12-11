@@ -2,7 +2,6 @@ public import FlatMap
 
 extension FlatMap where Source: ~Copyable & ~Escapable, Continuation: ~Copyable {
 
-    @frozen
     public enum Laws {}
 }
 
