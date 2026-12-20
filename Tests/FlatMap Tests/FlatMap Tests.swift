@@ -5,7 +5,7 @@ import Testing
 enum `FlatMap Tests` {}
 
 extension `FlatMap Tests` {
-    @Suite
+    @Suite(.timeLimit(.minutes(1)))
     struct `FlatMap selects continuations independently of parsing` {
 
         @Test
