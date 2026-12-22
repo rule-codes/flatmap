@@ -4,6 +4,14 @@ Use this package when the next step of a computation has to be chosen from a val
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/flatmap", branch: "main")`
+- `.product(name: "FlatMap", package: "flatmap")`
+- `.product(name: "FlatMap Test Support", package: "flatmap")`
+
 ## Products
 
 - `FlatMap` (library)
@@ -22,6 +30,10 @@ Class: atom.
 ### FlatMap
 
 - `FlatMap` (struct)
+
+### FlatMap_Test_Support
+
+- `FlatMap.Laws` (enum)
 
 ## Laws
 
